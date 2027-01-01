@@ -1,6 +1,6 @@
 # 项目需求与设计 Skill
 
-按当前问题开展需求、模型、架构、交互或任务与验收分析。先形成能支持当前决定的结论，再随实际用途增加细节；不绑定技术栈、设计工具或固定产物清单。
+按当前问题开展需求、模型、架构、交互、用户故事或业务验收设计。先形成能支持当前决定的结论，再随实际用途增加细节；不绑定技术栈、设计工具或固定产物清单。
 
 入口为 [SKILL.md](SKILL.md)。技能源码、安装副本与业务材料分别管理，业务产物不写入技能包。
 
@@ -12,10 +12,10 @@
 | 概念、关系、状态与数据 | [领域与数据模型](references/stages/modeling.md) |
 | 实现机制、技术比较与 demo | [技术架构与验证](references/stages/architecture.md) |
 | 任务路径、页面、反馈与恢复 | [交互与 UI 设计](references/stages/interaction.md) |
-| 交付切片、执行任务与验收 | [任务拆分](references/stages/issue-delivery.md) |
+| 用户故事与业务验收 | [行为与验收细化](references/stages/acceptance-detail.md)和[设计交接](references/stages/issue-delivery.md) |
 | 有效结论发生变化 | [变更分析](references/changes/impact.md) |
 
-这些能力可独立进入；五阶段称呼用于兼容已有项目，不是必经顺序。完整项目可以逐步往返完善，局部请求到本轮目的完成即可。详细规格、追溯与正式交接检查只在当前用途需要时增加。
+这些能力可独立使用。五阶段称呼用于兼容已有项目。按[维护责任](references/shared/document-structure.md#按维护责任组织文档)选择单篇、总览加专题或多主题组织方式。完整项目可以逐步往返完善，局部请求到本轮目的完成即可。详细规格、追溯与正式交接检查只在当前用途需要时增加。
 
 ## 使用
 
@@ -28,6 +28,8 @@ $project-design 帮我分析当前项目，本轮先明确目标和首期范围�
 技能尚未被宿主发现时，可明确要求读取实际入口。文件存在、手动读取成功与自动选择是不同状态；纯代码修复、部署执行和技能维护不启动业务分析。
 
 ## 文档怎样组织
+
+按[维护步骤](references/integrations/document-maintenance.md)处理新增、修订、合并和废弃。长期维护的[需求与设计正文](references/shared/document-types.md)按读者的业务问题组织。方案、计划和历史材料按用途关联。跨主题影响按[变更分析](references/changes/impact.md)复核。
 
 **默认直接更新已有主题，附加记录需要有具体用途。** 普通咨询在对话交付；单次保存无需创建项目配置、辅助目录、来源表、决策表、变更表、交接或评审报告。
 
@@ -54,6 +56,8 @@ $project-design 帮我分析当前项目，本轮先明确目标和首期范围�
 旧文档、编号和配置按有效内容复用；升级不自动迁移业务项目、重建任务或覆盖项目规则。
 
 ## 技能包的维护分工
+
+本技能独立交付需求、故事和业务验收设计。Issue 全流程归 `coder-assistant`，本包不维护 Issue 规范或任务平台流程。
 
 `SKILL.md` 维护默认行为和能力入口；`references/stages/` 只展开能力方法；`references/shared/` 维护按用途启用的公共规则；`selection/`、`entry/`、`changes/`、`integrations/` 分别提供选型、现状、变更及实际保存方法。示例用于校准深度，不作为项目事实。
 

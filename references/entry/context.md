@@ -11,7 +11,7 @@
 | 技术方案或关键 demo | 找相关链路、约束和待验证命题，进入 [架构与验证](../stages/architecture.md) |
 | 概念、数据或演进问题 | 进入 [模型设计](../stages/modeling.md) |
 | 用户任务与反馈 | 进入 [交互设计](../stages/interaction.md) |
-| 故事、任务或进展 | 进入 [交付切片](../stages/issue-delivery.md) |
+| 故事与业务验收设计 | 进入 [设计交接](../stages/issue-delivery.md) |
 | 改变有效结论 | 明确差异，再做 [变更分析](../changes/impact.md) |
 
 ## 有边界地了解现状
